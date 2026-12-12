@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="banner.png" alt="Ötüken Mod Banner" width="480">
+</p>
 
 # Ötüken Eklenti (S1.0)
 
@@ -37,8 +40,6 @@ Gartic.io için geliştirilmiş mod menüsü, tema, imleç ve yardımcı araç p
 
 ### Kanal ve Duyurular
 Yeni videolar, tanıtımlar ve sürüm duyuruları: [https://www.youtube.com/@Alibey383](https://www.youtube.com/@Alibey383)
-
-![Ötüken Mod Banner](banner.png)
 
 ---
 
