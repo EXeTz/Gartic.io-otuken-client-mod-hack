@@ -1,3 +1,5 @@
+![Ötüken Mod Banner](banner.png)
+
 # Ötüken Eklenti (S1.0)
 
 📺 **YouTube:** [YouTube Kanalı (@Alibey383)](https://www.youtube.com/@Alibey383)
