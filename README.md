@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="banner.png" alt="Ötüken Mod Banner" width="480">
-</p>
 
 # Ötüken Eklenti (S1.0)
 
